@@ -43,6 +43,8 @@ if (/https?:\/\/|0x[0-9a-fA-F]{8,}/.test(LINE)) {
 // Guard the shape of the joke, not just its size: the quoted
 // advice first, the two-word admission in the middle, and the
 // courtroom punchline — Exhibit A, defendant — closing it.
+// Three beats, three sentences, no fourth sentence to soften
+// the landing: the punchline must be the last thing read.
 if (!LINE.startsWith("My boss said 'put it in writing.'")) {
   throw new Error("entry line must open with the boss's quoted advice");
 }
